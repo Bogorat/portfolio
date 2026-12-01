@@ -255,7 +255,6 @@ images:
       description: ''
       collections:
         - Ary
-        - featured
 
   - path: Ary/New horizons III 1-2.jpg
     meta:
@@ -328,6 +327,7 @@ images:
       description: ''
       collections:
         - Ary
+        - featured
 
   - path: Ary/Reminiscence II.jpg
     meta:
@@ -420,6 +420,7 @@ images:
       description: ''
       collections:
         - Ary
+        - featured
 
   - path: Ary/Traffic in the sky.jpg
     meta:
